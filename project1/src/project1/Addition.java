@@ -10,10 +10,15 @@ public class Addition {
 		 
 	 }
 
-	static int multiply(int a,int b{
+	static int multiply(int a,int b){
 		return a*b;
 	}
 	 
+	
+	public void m1() {
+		
+		
+	}
 	 public static void main(String[] args) {
 		
 		 
